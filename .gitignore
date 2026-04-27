@@ -1,0 +1,20 @@
+# Variables de entorno y claves privadas
+.env
+*.env
+
+# Logs y datos
+*.log
+opportunities.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+dist/
+build/
+
+# Sistema
+.DS_Store
+*.txt
+*.tmp
